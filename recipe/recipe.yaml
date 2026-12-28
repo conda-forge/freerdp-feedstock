@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.35.0"
+  version: "3.35.1"
 
 package:
   name: freerdp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/FreeRDP/FreeRDP/releases/download/${{ version }}/freerdp-${{ version }}.tar.gz
-  sha256: 573106e98d0a5cc74d7321ac0966bc0a73a5e02f2c0acca72a2de30fbe39acb8
+  sha256: c9d237918f6ddb0823710ecb9e1e4ff3a4ccf6d0125a444dbf4dac7f0f20fbdb
 
 build:
   number: 0
